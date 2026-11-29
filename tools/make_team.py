@@ -12,6 +12,7 @@ head-and-shoulders tile around the face, resizes it to 480x600 and saves it as W
 assets/team/<slug>.webp. assets/team/team.json keeps the leaders, the students (order of first addition) and the contact.
 
     python tools/make_team.py "C:/Users/me/Downloads/Jane Doe jane@x.se.png" ...   # add or replace students
+    python tools/make_team.py --face 290,1080,520,520 --scale 3.8 "<Name> <email>.png"   # no face found / face too big
     python tools/make_team.py --remove "Jane Doe"                                  # take a student out
     python tools/make_team.py                                                      # only rewrite both pages
 """
@@ -46,31 +47,55 @@ def slug(name: str) -> str:
     return s or "member"
 
 
-def crop(src: Path, dst: Path) -> str:
+def _pad_sides(im, p: int):
+    """widen the photo by p px on each side with its own background: the edge columns repeated, then blurred more
+    the farther from the photo (so a too-narrow photo can still give a head-and-shoulders tile)"""
+    import cv2
+    import numpy as np
+    from PIL import Image
+    a = np.array(im)
+    big = cv2.copyMakeBorder(a, 0, 0, p, p, cv2.BORDER_REPLICATE)
+    blur = cv2.GaussianBlur(big, (0, 0), sigmaX=max(3.0, p / 2.5))   # strong in both directions: no streaks
+    w = np.zeros(big.shape[1], np.float32)
+    ramp = np.clip(np.arange(p, 0, -1) / max(1, p * 0.15), 0, 1)      # 1 a short way out, 0 at the photo edge
+    w[:p], w[p + a.shape[1]:] = ramp, ramp[::-1]
+    k = max(1, int(p * 0.4))                                         # feather the seam into the photo itself
+    inner = np.linspace(0.6, 0.0, k)
+    w[p:p + k] = np.maximum(w[p:p + k], inner)
+    w[p + a.shape[1] - k:p + a.shape[1]] = np.maximum(w[p + a.shape[1] - k:p + a.shape[1]], inner[::-1])
+    out = big * (1 - w[None, :, None]) + blur * w[None, :, None]
+    return Image.fromarray(out.astype(np.uint8))
+
+
+def crop(src: Path, dst: Path, face=None, scale: float = 2.9) -> str:
+    """face = (x, y, w, h) in source pixels when the detector finds none (e.g. glasses); scale = tile height in face
+    heights (2.9 default; larger = more head and shoulders, smaller face)"""
     import cv2
     import numpy as np
     from PIL import Image, ImageOps
     im = ImageOps.exif_transpose(Image.open(src)).convert("RGB")
     W, H = im.size
     g = cv2.cvtColor(np.array(im), cv2.COLOR_RGB2GRAY)
-    faces = []
+    faces = [tuple(face)] if face else []
     for xml in ("haarcascade_frontalface_default.xml", "haarcascade_frontalface_alt2.xml"):
+        if faces:
+            break
         c = cv2.CascadeClassifier(os.path.join(cv2.data.haarcascades, xml))
         for sf, mn in ((1.1, 6), (1.05, 4), (1.05, 3)):
             faces = [r for r in c.detectMultiScale(g, scaleFactor=sf, minNeighbors=mn, minSize=(W // 8, W // 8)) if r[2] >= 0.3 * W]
             if faces:
                 break
-        if faces:
-            break
     if faces:
         x, y, w, h = max(faces, key=lambda r: r[2] * r[3])
         cx, cy = x + w / 2, y + h / 2 + 0.12 * h
-        ch = min(H, 2.9 * h)
+        ch = min(H, scale * h)
         cw = ch * 4 / 5
-        if cw > W:
-            cw = W
-            ch = cw * 5 / 4
-        how = "face"
+        how = "face given" if face else "face"
+        if cw > W:                                   # photo narrower than the tile: pad its sides with background
+            p = int(np.ceil((cw - W) / 2)) + 2
+            im = _pad_sides(im, p)
+            W, cx = im.size[0], cx + p
+            how += f", sides padded {p} px"
     else:
         cw = W
         ch = min(H, cw * 5 / 4)
@@ -242,11 +267,21 @@ def main(argv):
         drop = set(argv[1:])
         people[:] = [p for p in people if p["name"] not in drop]
         argv = []
-    for f in argv:
+    face, scale = None, 2.9                          # --face x,y,w,h and --scale s apply to the files after them
+    files = []
+    it = iter(argv)
+    for a in it:
+        if a == "--face":
+            face = tuple(int(v) for v in next(it).split(","))
+        elif a == "--scale":
+            scale = float(next(it))
+        else:
+            files.append((a, face, scale))
+    for f, fc, sc in files:
         src = Path(f)
         name, email = parse(src)
         img = slug(name) + ".webp"
-        how = crop(src, TEAM / img)
+        how = crop(src, TEAM / img, face=fc, scale=sc)
         entry = {"name": name, "email": email, "img": img}
         old = next((k for k, p in enumerate(people) if p["name"] == name), None)
         if old is None:
