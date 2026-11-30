@@ -3899,6 +3899,261 @@
      "sha256": "34cf7baf15600f9df6bcd08d5fe325a06cea20ea58a03b898aa4f4930748f6ac"
     }
    ]
+  },
+  {
+   "id": "enrol-A",
+   "kind": "enrolment",
+   "title": "Piece A (type AB), from 8 photos",
+   "bin_short": "Table scan",
+   "contents": "Piece A: type AB",
+   "type": "AB",
+   "views": 8,
+   "length_mm": 412.1,
+   "od_mm": 11.8,
+   "glb": "data/enrol-A/scene.glb",
+   "glb_bytes": 139912,
+   "triangles": 7336,
+   "photos": [
+    {
+     "src": "data/enrol-A/photo1.webp",
+     "caption": "Photo s04: Piece A alone on the table",
+     "w": 1280,
+     "h": 720
+    }
+   ],
+   "thumb": "data/enrol-A/photo1.webp"
+  },
+  {
+   "id": "enrol-B",
+   "kind": "enrolment",
+   "title": "Piece B (type AB), from 10 photos",
+   "bin_short": "Table scan",
+   "contents": "Piece B: type AB",
+   "type": "AB",
+   "views": 10,
+   "length_mm": 413.7,
+   "od_mm": 12.0,
+   "glb": "data/enrol-B/scene.glb",
+   "glb_bytes": 137604,
+   "triangles": 7248,
+   "photos": [
+    {
+     "src": "data/enrol-B/photo1.webp",
+     "caption": "Photo v05: Piece B alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-B/photo2.webp",
+     "caption": "The fitted model drawn on photo v05 (edge check of the fit)",
+     "w": 1261,
+     "h": 1005
+    }
+   ],
+   "thumb": "data/enrol-B/photo1.webp"
+  },
+  {
+   "id": "enrol-X1",
+   "kind": "enrolment",
+   "title": "Piece X1 (type X), from 10 photos",
+   "bin_short": "Table scan",
+   "contents": "Piece X1: type X",
+   "type": "X",
+   "views": 10,
+   "length_mm": 322.7,
+   "od_mm": 14.9,
+   "glb": "data/enrol-X1/scene.glb",
+   "glb_bytes": 102468,
+   "triangles": 5456,
+   "photos": [
+    {
+     "src": "data/enrol-X1/photo1.webp",
+     "caption": "Photo v05: Piece X1 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-X1/photo2.webp",
+     "caption": "The fitted model drawn on photo v05 (edge check of the fit)",
+     "w": 900,
+     "h": 2253
+    }
+   ],
+   "thumb": "data/enrol-X1/photo1.webp"
+  },
+  {
+   "id": "enrol-X2",
+   "kind": "enrolment",
+   "title": "Piece X2 (type X), from 10 photos",
+   "bin_short": "Table scan",
+   "contents": "Piece X2: type X",
+   "type": "X",
+   "views": 10,
+   "length_mm": 323.7,
+   "od_mm": 14.8,
+   "glb": "data/enrol-X2/scene.glb",
+   "glb_bytes": 101884,
+   "triangles": 5424,
+   "photos": [
+    {
+     "src": "data/enrol-X2/photo1.webp",
+     "caption": "Photo v05: Piece X2 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-X2/photo2.webp",
+     "caption": "The fitted model drawn on photo v05 (edge check of the fit)",
+     "w": 900,
+     "h": 1751
+    }
+   ],
+   "thumb": "data/enrol-X2/photo1.webp"
+  },
+  {
+   "id": "enrol-Y1",
+   "kind": "enrolment",
+   "title": "Piece Y1 (type Y), from 10 photos",
+   "bin_short": "Table scan",
+   "contents": "Piece Y1: type Y",
+   "type": "Y",
+   "views": 10,
+   "length_mm": 367.8,
+   "od_mm": 15.6,
+   "glb": "data/enrol-Y1/scene.glb",
+   "glb_bytes": 115716,
+   "triangles": 6192,
+   "photos": [
+    {
+     "src": "data/enrol-Y1/photo1.webp",
+     "caption": "Photo v05: Piece Y1 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-Y1/photo2.webp",
+     "caption": "The fitted model drawn on photo v05 (edge check of the fit)",
+     "w": 900,
+     "h": 1777
+    }
+   ],
+   "thumb": "data/enrol-Y1/photo1.webp"
+  },
+  {
+   "id": "enrol-Y2",
+   "kind": "enrolment",
+   "title": "Piece Y2 (type Y), from 10 photos",
+   "bin_short": "Table scan",
+   "contents": "Piece Y2: type Y",
+   "type": "Y",
+   "views": 10,
+   "length_mm": 365.8,
+   "od_mm": 15.6,
+   "glb": "data/enrol-Y2/scene.glb",
+   "glb_bytes": 115712,
+   "triangles": 6192,
+   "photos": [
+    {
+     "src": "data/enrol-Y2/photo1.webp",
+     "caption": "Photo v05: Piece Y2 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-Y2/photo2.webp",
+     "caption": "The fitted model drawn on photo v05 (edge check of the fit)",
+     "w": 900,
+     "h": 1833
+    }
+   ],
+   "thumb": "data/enrol-Y2/photo1.webp"
+  },
+  {
+   "id": "enrol-Y3",
+   "kind": "enrolment",
+   "title": "Piece Y3 (type Y), from 10 photos",
+   "bin_short": "Table scan",
+   "contents": "Piece Y3: type Y",
+   "type": "Y",
+   "views": 10,
+   "length_mm": 370.7,
+   "od_mm": 15.8,
+   "glb": "data/enrol-Y3/scene.glb",
+   "glb_bytes": 116864,
+   "triangles": 6256,
+   "photos": [
+    {
+     "src": "data/enrol-Y3/photo1.webp",
+     "caption": "Photo v05: Piece Y3 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-Y3/photo2.webp",
+     "caption": "The fitted model drawn on photo v05 (edge check of the fit)",
+     "w": 900,
+     "h": 1803
+    }
+   ],
+   "thumb": "data/enrol-Y3/photo1.webp"
+  },
+  {
+   "id": "enrol-teach-X1",
+   "kind": "enrolment",
+   "title": "X1 again, by the teach-in software (2026-11-24) (type X), from 10 photos",
+   "bin_short": "Teach-in trial",
+   "contents": "X1: type X",
+   "type": "X",
+   "views": 10,
+   "length_mm": 371.4,
+   "od_mm": 14.8,
+   "glb": "data/enrol-teach-X1/scene.glb",
+   "glb_bytes": 113164,
+   "triangles": 6176,
+   "photos": [
+    {
+     "src": "data/enrol-teach-X1/photo1.webp",
+     "caption": "Photo v05 taken by the teach-in software",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-teach-X1/photo2.webp",
+     "caption": "All photos with the enrolled model drawn on them (purple)",
+     "w": 1280,
+     "h": 1800
+    }
+   ],
+   "thumb": "data/enrol-teach-X1/photo1.webp"
+  },
+  {
+   "id": "enrol-teach-N1",
+   "kind": "enrolment",
+   "title": "A new tube, by the teach-in software (2026-11-24) (no type yet), from 10 photos",
+   "bin_short": "Teach-in trial",
+   "contents": "New tube: no type yet",
+   "type": null,
+   "views": 10,
+   "length_mm": 417.0,
+   "od_mm": 12.2,
+   "glb": "data/enrol-teach-N1/scene.glb",
+   "glb_bytes": 128140,
+   "triangles": 7008,
+   "photos": [
+    {
+     "src": "data/enrol-teach-N1/photo1.webp",
+     "caption": "Photo v05 taken by the teach-in software",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-teach-N1/photo2.webp",
+     "caption": "All photos with the enrolled model drawn on them (purple)",
+     "w": 1280,
+     "h": 1800
+    }
+   ],
+   "thumb": "data/enrol-teach-N1/photo1.webp"
   }
  ],
  "context": {

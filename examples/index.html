@@ -39,6 +39,7 @@ model-viewer{width:100%;height:min(70vh,640px);background:#eef1f4;--poster-color
 .photo{display:none;width:100%;height:min(70vh,640px);object-fit:contain;background:#111}
 .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--ink3);padding:8px 12px}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:5px;margin-right:5px;vertical-align:-1px}
+.intro{color:var(--ink3,#555);font-size:14.5px;line-height:1.5;max-width:900px;margin:-4px 0 12px}
 </style>
 </head>
 <body>
@@ -49,6 +50,9 @@ model-viewer{width:100%;height:min(70vh,640px);background:#eef1f4;--poster-color
 <span class="back"><a href="../">&larr; pipeFit digital poster</a> &nbsp;&middot;&nbsp; <a href="../wara/">&larr; WARA Team HVäst</a></span>
 </header>
 
+<h2>Tube enrolment</h2>
+<p class="intro">Before tubes can be found in a bin, each tube is enrolled once: it lies alone on a table, the robot&rsquo;s wrist camera takes about ten photos around it, and pipeFit fits its parametric model (straights, bends and connectors) to the photos. The first seven are the enrolled lab tubes used in the examples below. The last two are a trial of the teach-in software (2026-11-24), which takes the photos and builds the model itself; a repeat scan of the same tube gave the same shape (within about 1&nbsp;mm RMS) but stopped the model at different places near the end connectors, so the teach-in software is still being improved.</p>
+<div class="grid" id="enrol"></div>
 <h2>Real scans</h2>
 <div class="grid" id="real"></div>
 <h2>Simulation</h2>
@@ -79,7 +83,7 @@ model-viewer{width:100%;height:min(70vh,640px);background:#eef1f4;--poster-color
     title.textContent = e.title;
     mv.src = e.glb;
     modes.innerHTML = '';
-    const opts = [['3d', '3-D']].concat((e.photos || []).map((p, i) => [String(i), (e.kind === 'real' ? 'Photo ' : 'Picture ') + (i + 1)]));
+    const opts = [['3d', '3-D']].concat((e.photos || []).map((p, i) => [String(i), (e.kind !== 'simulation' ? 'Photo ' : 'Picture ') + (i + 1)]));
     for (const [k, label] of opts) {
       const b = document.createElement('button'); b.type = 'button'; b.dataset.k = k; b.textContent = label;
       b.addEventListener('click', () => show(k, e)); modes.appendChild(b);
@@ -96,7 +100,7 @@ model-viewer{width:100%;height:min(70vh,640px);background:#eef1f4;--poster-color
     const d3 = document.createElement('em'); d3.className = 'd3'; d3.textContent = '3-D';
     t.append(img, cap, d3);
     t.addEventListener('click', () => open(e));
-    document.getElementById(e.kind === 'real' ? 'real' : 'sim').appendChild(t);
+    document.getElementById(e.kind === 'real' ? 'real' : e.kind === 'enrolment' ? 'enrol' : 'sim').appendChild(t);
   }
   document.getElementById('close').addEventListener('click', () => dlg.close());
   dlg.addEventListener('click', ev => { if (ev.target === dlg) dlg.close(); });
