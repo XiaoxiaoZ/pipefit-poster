@@ -83,7 +83,7 @@ model-viewer{width:100%;height:min(70vh,640px);background:#eef1f4;--poster-color
     title.textContent = e.title;
     mv.src = e.glb;
     modes.innerHTML = '';
-    const opts = [['3d', '3-D']].concat((e.photos || []).map((p, i) => [String(i), (e.kind !== 'simulation' ? 'Photo ' : 'Picture ') + (i + 1)]));
+    const opts = [['3d', '3-D']].concat((e.photos || []).map((p, i) => [String(i), i && e.photos.length > 3 ? String(i + 1) : (e.kind !== 'simulation' ? 'Photo ' : 'Picture ') + (i + 1)]));
     for (const [k, label] of opts) {
       const b = document.createElement('button'); b.type = 'button'; b.dataset.k = k; b.textContent = label;
       b.addEventListener('click', () => show(k, e)); modes.appendChild(b);

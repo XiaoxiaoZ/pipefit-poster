@@ -3919,6 +3919,48 @@
      "caption": "Photo s04: Piece A alone on the table",
      "w": 1280,
      "h": 720
+    },
+    {
+     "src": "data/enrol-A/photo2.webp",
+     "caption": "Photo s01: Piece A alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-A/photo3.webp",
+     "caption": "Photo s02: Piece A alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-A/photo4.webp",
+     "caption": "Photo s03: Piece A alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-A/photo5.webp",
+     "caption": "Photo s05: Piece A alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-A/photo6.webp",
+     "caption": "Photo s06: Piece A alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-A/photo7.webp",
+     "caption": "Photo s07: Piece A alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-A/photo8.webp",
+     "caption": "Photo s08: Piece A alone on the table",
+     "w": 1280,
+     "h": 720
     }
    ],
    "thumb": "data/enrol-A/photo1.webp"
@@ -3945,6 +3987,60 @@
     },
     {
      "src": "data/enrol-B/photo2.webp",
+     "caption": "Photo v01: Piece B alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-B/photo3.webp",
+     "caption": "Photo v02: Piece B alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-B/photo4.webp",
+     "caption": "Photo v03: Piece B alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-B/photo5.webp",
+     "caption": "Photo v04: Piece B alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-B/photo6.webp",
+     "caption": "Photo v06: Piece B alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-B/photo7.webp",
+     "caption": "Photo v07: Piece B alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-B/photo8.webp",
+     "caption": "Photo v08: Piece B alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-B/photo9.webp",
+     "caption": "Photo v09: Piece B alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-B/photo10.webp",
+     "caption": "Photo v10: Piece B alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-B/photo11.webp",
      "caption": "The fitted model drawn on photo v05 (edge check of the fit)",
      "w": 1261,
      "h": 1005
@@ -3974,6 +4070,60 @@
     },
     {
      "src": "data/enrol-X1/photo2.webp",
+     "caption": "Photo v01: Piece X1 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-X1/photo3.webp",
+     "caption": "Photo v02: Piece X1 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-X1/photo4.webp",
+     "caption": "Photo v03: Piece X1 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-X1/photo5.webp",
+     "caption": "Photo v04: Piece X1 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-X1/photo6.webp",
+     "caption": "Photo v06: Piece X1 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-X1/photo7.webp",
+     "caption": "Photo v07: Piece X1 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-X1/photo8.webp",
+     "caption": "Photo v08: Piece X1 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-X1/photo9.webp",
+     "caption": "Photo v09: Piece X1 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-X1/photo10.webp",
+     "caption": "Photo v10: Piece X1 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-X1/photo11.webp",
      "caption": "The fitted model drawn on photo v05 (edge check of the fit)",
      "w": 900,
      "h": 2253
@@ -4003,6 +4153,60 @@
     },
     {
      "src": "data/enrol-X2/photo2.webp",
+     "caption": "Photo v01: Piece X2 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-X2/photo3.webp",
+     "caption": "Photo v02: Piece X2 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-X2/photo4.webp",
+     "caption": "Photo v03: Piece X2 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-X2/photo5.webp",
+     "caption": "Photo v04: Piece X2 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-X2/photo6.webp",
+     "caption": "Photo v06: Piece X2 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-X2/photo7.webp",
+     "caption": "Photo v07: Piece X2 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-X2/photo8.webp",
+     "caption": "Photo v08: Piece X2 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-X2/photo9.webp",
+     "caption": "Photo v09: Piece X2 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-X2/photo10.webp",
+     "caption": "Photo v10: Piece X2 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-X2/photo11.webp",
      "caption": "The fitted model drawn on photo v05 (edge check of the fit)",
      "w": 900,
      "h": 1751
@@ -4032,6 +4236,60 @@
     },
     {
      "src": "data/enrol-Y1/photo2.webp",
+     "caption": "Photo v01: Piece Y1 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-Y1/photo3.webp",
+     "caption": "Photo v02: Piece Y1 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-Y1/photo4.webp",
+     "caption": "Photo v03: Piece Y1 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-Y1/photo5.webp",
+     "caption": "Photo v04: Piece Y1 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-Y1/photo6.webp",
+     "caption": "Photo v06: Piece Y1 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-Y1/photo7.webp",
+     "caption": "Photo v07: Piece Y1 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-Y1/photo8.webp",
+     "caption": "Photo v08: Piece Y1 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-Y1/photo9.webp",
+     "caption": "Photo v09: Piece Y1 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-Y1/photo10.webp",
+     "caption": "Photo v10: Piece Y1 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-Y1/photo11.webp",
      "caption": "The fitted model drawn on photo v05 (edge check of the fit)",
      "w": 900,
      "h": 1777
@@ -4061,6 +4319,60 @@
     },
     {
      "src": "data/enrol-Y2/photo2.webp",
+     "caption": "Photo v01: Piece Y2 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-Y2/photo3.webp",
+     "caption": "Photo v02: Piece Y2 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-Y2/photo4.webp",
+     "caption": "Photo v03: Piece Y2 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-Y2/photo5.webp",
+     "caption": "Photo v04: Piece Y2 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-Y2/photo6.webp",
+     "caption": "Photo v06: Piece Y2 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-Y2/photo7.webp",
+     "caption": "Photo v07: Piece Y2 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-Y2/photo8.webp",
+     "caption": "Photo v08: Piece Y2 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-Y2/photo9.webp",
+     "caption": "Photo v09: Piece Y2 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-Y2/photo10.webp",
+     "caption": "Photo v10: Piece Y2 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-Y2/photo11.webp",
      "caption": "The fitted model drawn on photo v05 (edge check of the fit)",
      "w": 900,
      "h": 1833
@@ -4090,6 +4402,60 @@
     },
     {
      "src": "data/enrol-Y3/photo2.webp",
+     "caption": "Photo v01: Piece Y3 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-Y3/photo3.webp",
+     "caption": "Photo v02: Piece Y3 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-Y3/photo4.webp",
+     "caption": "Photo v03: Piece Y3 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-Y3/photo5.webp",
+     "caption": "Photo v04: Piece Y3 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-Y3/photo6.webp",
+     "caption": "Photo v06: Piece Y3 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-Y3/photo7.webp",
+     "caption": "Photo v07: Piece Y3 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-Y3/photo8.webp",
+     "caption": "Photo v08: Piece Y3 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-Y3/photo9.webp",
+     "caption": "Photo v09: Piece Y3 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-Y3/photo10.webp",
+     "caption": "Photo v10: Piece Y3 alone on the table",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-Y3/photo11.webp",
      "caption": "The fitted model drawn on photo v05 (edge check of the fit)",
      "w": 900,
      "h": 1803
@@ -4119,6 +4485,60 @@
     },
     {
      "src": "data/enrol-teach-X1/photo2.webp",
+     "caption": "Photo v01 taken by the teach-in software",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-teach-X1/photo3.webp",
+     "caption": "Photo v02 taken by the teach-in software",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-teach-X1/photo4.webp",
+     "caption": "Photo v03 taken by the teach-in software",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-teach-X1/photo5.webp",
+     "caption": "Photo v04 taken by the teach-in software",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-teach-X1/photo6.webp",
+     "caption": "Photo v06 taken by the teach-in software",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-teach-X1/photo7.webp",
+     "caption": "Photo v07 taken by the teach-in software",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-teach-X1/photo8.webp",
+     "caption": "Photo v08 taken by the teach-in software",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-teach-X1/photo9.webp",
+     "caption": "Photo v09 taken by the teach-in software",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-teach-X1/photo10.webp",
+     "caption": "Photo v10 taken by the teach-in software",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-teach-X1/photo11.webp",
      "caption": "All photos with the enrolled model drawn on them (purple)",
      "w": 1280,
      "h": 1800
@@ -4148,6 +4568,60 @@
     },
     {
      "src": "data/enrol-teach-N1/photo2.webp",
+     "caption": "Photo v01 taken by the teach-in software",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-teach-N1/photo3.webp",
+     "caption": "Photo v02 taken by the teach-in software",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-teach-N1/photo4.webp",
+     "caption": "Photo v03 taken by the teach-in software",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-teach-N1/photo5.webp",
+     "caption": "Photo v04 taken by the teach-in software",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-teach-N1/photo6.webp",
+     "caption": "Photo v06 taken by the teach-in software",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-teach-N1/photo7.webp",
+     "caption": "Photo v07 taken by the teach-in software",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-teach-N1/photo8.webp",
+     "caption": "Photo v08 taken by the teach-in software",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-teach-N1/photo9.webp",
+     "caption": "Photo v09 taken by the teach-in software",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-teach-N1/photo10.webp",
+     "caption": "Photo v10 taken by the teach-in software",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "src": "data/enrol-teach-N1/photo11.webp",
      "caption": "All photos with the enrolled model drawn on them (purple)",
      "w": 1280,
      "h": 1800
