@@ -70,7 +70,7 @@ model-viewer{width:100%;height:min(70vh,640px);background:#eef1f4;--poster-color
 
 <script>
 (async function () {
-  const m = await fetch('data/manifest.json').then(r => r.json());
+  const m = await fetch('data/manifest.json', {cache: 'no-cache'}).then(r => r.json());   // always revalidate: the list changes
   const dlg = document.getElementById('dlg'), mv = document.getElementById('mv'), ph = document.getElementById('ph'),
         modes = document.getElementById('modes'), title = document.getElementById('dlg-title');
   function short(e) { return (e.bin_short || '') + ' · ' + String(e.contents || '').split(':')[0].split(',')[0].replace(/\s*\(.*\)/, ''); }
