@@ -26,6 +26,25 @@ def sub1(t, old, new):
     return t.replace(old, new)
 
 
+def grasp_extras(w):
+    """WARA page only (2026-12-02): AnyGrasp named in grasp step 2, a step 3 'Check and re-rank', and the section
+    'Choosing the grasp' (consistency check and re-ranking, tools/wara_grasp_section.html) after the grasping card.
+    The main page keeps its three grasp steps."""
+    here = Path(__file__).resolve().parent
+    step = (here / "wara_grasp_step.html").read_text(encoding="utf-8")
+    section = (here / "wara_grasp_section.html").read_text(encoding="utf-8")
+    old2 = ('<div class="t"><span class="num">2</span>AI grasp finder</div><p class="muted">Proposes many gripper '
+            'poses on these points and gives each one a score.</p></div></div>\n')
+    new2 = ('<div class="t"><span class="num">2</span>AI grasp finder</div><p class="muted">AnyGrasp proposes many '
+            'gripper poses on the chosen tube and gives each one a score.</p></div></div>\n')
+    w = sub1(w, old2, new2 + step)
+    w = sub1(w, '<div class="t"><span class="num accent">3</span>Safe pick</div>',
+             '<div class="t"><span class="num accent">4</span>Safe pick</div>')
+    end = ('<p class="small">Grasp point from the 3‑D copy. The tube was held at the first try and lifted out of the '
+           'bin without slipping.</p>\n</div>\n</div>\n</section>\n')
+    return sub1(w, end, end + "\n" + section)
+
+
 def build():
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     import make_team
@@ -42,6 +61,7 @@ def build():
     w, n = re.subn(r'<section id="poster">.*?</section>', lambda m: POSTER_LINK, w, flags=re.S)
     assert n == 1
     w = make_team.wara_extras(w, make_team.load_team())
+    w = grasp_extras(w)
     w = sub1(w, "<title>pipeFit: how a robot learns to see tangled tubes</title>", "<title>" + TITLE + "</title>")
     w = sub1(w, '<meta property="og:title" content="pipeFit: how a robot learns to see tangled tubes">',
              '<meta property="og:title" content="' + TITLE + '">')

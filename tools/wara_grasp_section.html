@@ -1,0 +1,32 @@
+<section class="card" id="choosegrasp">
+<div class="label accent">Choosing the grasp</div>
+<h2>Ask the grasp finder 15 times, then re-rank</h2>
+<p class="muted" style="margin-bottom:14px">The AI grasp finder, AnyGrasp, proposes gripper poses on the chosen tube and scores each one. We use it as it is, without retraining. Two steps on top of it decide which proposal the robot takes.</p>
+<div class="stack">
+<div class="box tint">
+<div style="font-weight:700;margin-bottom:6px">Why its first choice is not enough</div>
+<p class="muted" style="margin-bottom:8px"><b>The top grasp jumps.</b> Each view keeps 15 depth frames. Run on each frame of the same scene, AnyGrasp's first choice lands on another part of the tube, because the depth noise changes a little every time.</p>
+<p class="muted"><b>The score rates the grasp, not the carry.</b> AnyGrasp sees only points: not the centre of gravity, the bin walls or where the tube goes. A tube gripped near one end swings like a lever and can hit the bin on the way out.</p>
+</div>
+<a class="cardimg" href="assets/grasp/anygrasp_frames.gif"><img src="assets/grasp/anygrasp_frames.gif" width="734" height="476" loading="lazy" alt="AnyGrasp run on 15 depth frames of the same scene: the rank-1 grasp moves to a different part of the tube from frame to frame"></a>
+<p class="small" style="margin-top:-6px">One scene, 15 depth frames: watch where rank 1 (green) lands each time.</p>
+<div class="spdlist">
+<div class="spd"><div class="n">1</div><p><b>Consistency check.</b> Grasps that come back in many of the 15 frames, within 1 cm of each other, form a group. Each group is represented by one <b>super candidate</b>: the member AnyGrasp ranked highest. A place it keeps choosing is a place it is sure about.</p></div>
+</div>
+<a class="cardimg" href="assets/grasp/consistency.gif"><img src="assets/grasp/consistency.gif" width="1280" height="720" loading="lazy" alt="Grasp candidates from all 15 frames gathered on one tube and grouped where they agree"></a>
+<div class="spdlist">
+<div class="spd"><div class="n">2</div><p><b>Re-ranking.</b> A small model (logistic regression) turns a few measurable features of each super candidate into the chance that the whole pick and place succeeds: held, lifted and carried to the table without touching the bin. The robot takes the most likely one.</p></div>
+</div>
+<div class="chips" style="margin:0">
+<span class="chip">AnyGrasp score</span><span class="chip">how often it came back</span><span class="chip">position spread</span><span class="chip">orientation spread</span><span class="chip">distance to centre of gravity</span><span class="chip">clearance</span><span class="chip">hand-to-wall distance</span><span class="chip">approach angles</span>
+</div>
+<div class="row"><div class="ico blue"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2" fill="none" stroke="#1F5FA8" stroke-width="2"/><path d="M8 20 L16 20 M12 16 L12 20" stroke="#1F5FA8" stroke-width="2" stroke-linecap="round"/></svg></div><div><div class="h">Learned in simulation</div><p>Many robot cells side by side in Isaac Sim tried every candidate: about <b>330 pick attempts in about 3 hours</b>. Each one says which features came before a failure.</p></div></div>
+<a class="cardimg" href="assets/grasp/sim_cells.webp"><img src="assets/grasp/sim_cells.webp" width="1200" height="755" loading="lazy" alt="Isaac Sim with many robot cells, each with a bin of tubes, running pick attempts in parallel"></a>
+<div class="box blue">
+<div style="font-weight:700;margin-bottom:6px">Same tube, two rankings</div>
+<a class="cardimg" href="assets/grasp/rerank_compare.gif" style="margin:6px 0 8px"><img src="assets/grasp/rerank_compare.gif" width="1336" height="832" loading="lazy" alt="Left: AnyGrasp alone on one frame, ranked by its score. Right: the super candidates re-ranked by our model, with the inputs that weighed most"></a>
+<p class="small">Left: AnyGrasp alone, one frame, ranked by its own score. Right: the super candidates after the consistency check, re-ranked by our model; S0 is its pick. The table shows which inputs weighed most.</p>
+</div>
+</div>
+<p class="spdnote"><b>Why this way:</b> no grasp model to retrain, and only a few hundred simulated picks to learn from. Each feature has a meaning, so a poor choice can be explained. Next we measure how many more tubes reach the table safely than with AnyGrasp's own first choice.</p>
+</section>
