@@ -6,7 +6,7 @@
 <div class="box tint">
 <div style="font-weight:700;margin-bottom:6px">Why its first choice is not enough</div>
 <p class="muted" style="margin-bottom:8px"><b>The top grasp jumps.</b> Each view keeps 15 depth frames. Run on each frame of the same scene, AnyGrasp's first choice lands on another part of the tube, because the depth noise changes a little every time.</p>
-<p class="muted"><b>The score rates the grasp, not the carry.</b> AnyGrasp sees only points: not the centre of gravity, the bin walls or where the tube goes. A tube gripped near one end swings like a lever and can hit the bin on the way out.</p>
+<p class="muted"><b>The score rates the grasp, not the carry.</b> AnyGrasp gets the tubes and the bin as points and avoids collisions at the grasp itself, but it does not know the tube's centre of gravity or where the tube goes next. A tube gripped far from its centre of gravity can tilt like a lever and hit the bin on the way out.</p>
 </div>
 <a class="cardimg" href="assets/grasp/anygrasp_frames.gif"><img src="assets/grasp/anygrasp_frames.gif" width="734" height="476" loading="lazy" alt="AnyGrasp run on 15 depth frames of the same scene: the rank-1 grasp moves to a different part of the tube from frame to frame"></a>
 <p class="small" style="margin-top:-6px">One scene, 15 depth frames: watch where rank 1 (green) lands each time.</p>
@@ -25,7 +25,7 @@
 <div class="box blue">
 <div style="font-weight:700;margin-bottom:6px">Same tube, two rankings</div>
 <a class="cardimg" href="assets/grasp/rerank_compare.gif" style="margin:6px 0 8px"><img src="assets/grasp/rerank_compare.gif" width="1336" height="832" loading="lazy" alt="Left: AnyGrasp alone on one frame, ranked by its score. Right: the super candidates re-ranked by our model, with the inputs that weighed most"></a>
-<p class="small">Left: AnyGrasp alone, one frame, ranked by its own score. Right: the super candidates after the consistency check, re-ranked by our model; S0 is its pick. The table shows which inputs weighed most.</p>
+<p class="small">Left: AnyGrasp alone, one frame, ranked by its own score. Right: the super candidates after the consistency check, re-ranked by our model. Its pick is S1. S0, first before the re-ranking, had failed on the real robot (contact but no lift); the model moves it down to 7th. The table shows which inputs weighed most.</p>
 </div>
 </div>
 <p class="spdnote"><b>Why this way:</b> no grasp model to retrain, and only a few hundred simulated picks to learn from. Each feature has a meaning, so a poor choice can be explained. Next we measure how many more tubes reach the table safely than with AnyGrasp's own first choice.</p>
